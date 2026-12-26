@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ExcelMcpServer/ExcelMcpServer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ExcelMcpServer.Tests/ExcelMcpServer.Tests.csproj" />
+  </Folder>
+</Solution>
